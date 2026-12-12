@@ -1,16 +1,16 @@
-<<<<<<< HEAD
-# Day 5 Git Practice
+
+# AI Session - Day 5 Git Practice
 
 ## About
-Learning Git and GitHub.
+This repository contains my daily Python and Git practice.
 
-## Topics
-1. Git initialization
-2. Git add
-3. Git commit
+## Topics Covered
+1. Python programming
+2. Git initialization
+3. Git add and commit
 4. Git push
 5. Gitignore
 6. README file
-=======
-# AI_session-
->>>>>>> 9d7b83877a4ffb4911c3baef47665c6ff850c330
+
+## Purpose
+To understand Git and GitHub and learn how to manage project files.
